@@ -54,7 +54,7 @@ I began this project to test the new Google Ink API. While I was working on it, 
 -   **Ink API Version:** **1.1.0-alpha14**
 -   **Kotlin Version:** **2.5.0**
 -   **AGP Version:** **9.5.3**
--   **Gradle Version:** **9.9.2**
+-   **Gradle Version:** **9.9.4**
 
 ## 📚 References & Useful Links
 
